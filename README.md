@@ -1,1 +1,1 @@
-# Ice-Cream-Parlor
+# Ice-Cream-Parlor This C# program finds **two ice cream flavors whose prices add up to a given amount** `m` and returns their 1-based indices. It uses a dictionary to store seen prices and quickly check for the complementary price needed to reach `m`.
